@@ -1,0 +1,4 @@
+# Greedy Algorithms Project Dependencies
+# Tested with Python 3.10+
+
+matplotlib==3.7.2
